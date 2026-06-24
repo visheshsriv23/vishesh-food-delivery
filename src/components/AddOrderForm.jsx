@@ -10,7 +10,6 @@ export default function AddOrderForm({ setActivePage }) {
 
   const handleSubmit = (e) => {
     e.preventDefault();
-
     if (!restaurantName.trim() || !itemCount || !deliveryDistance) {
       setErrorMessage('All input variables must be populated.');
       return;
